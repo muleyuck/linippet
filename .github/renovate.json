@@ -34,8 +34,8 @@
 
     { "matchManagers": ["gomod"], "matchDepTypes": ["indirect"], "matchUpdateTypes": ["patch", "minor"], "automerge": true },
 
-    { "matchManagers": ["gomod"], "matchDepNames": ["go"], "matchDepTypes": ["golang"], "rangeStrategy": "bump", "groupName": "go toolchain", "automerge": false },
-    { "matchManagers": ["mise"], "matchDepNames": ["go"], "groupName": "go toolchain", "automerge": false },
+    { "matchManagers": ["gomod"], "matchDepNames": ["go"], "matchDepTypes": ["golang"], "rangeStrategy": "bump", "groupName": "go toolchain", "automerge": true },
+    { "matchManagers": ["mise"], "matchDepNames": ["go"], "groupName": "go toolchain", "automerge": true },
     { "matchManagers": ["mise"], "matchDepNames": ["go"], "matchUpdateTypes": ["major"], "enabled": false },
 
     { "matchManagers": ["mise", "custom.regex"], "matchDepNames": ["golangci-lint"], "groupName": "golangci-lint", "matchUpdateTypes": ["patch", "minor"], "automerge": true },
